@@ -1,0 +1,29 @@
+# Terraform 本地状态文件（若使用远程后端，这些不应被提交）
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform 变量文件（含敏感信息）
+terraform.tfvars
+*.auto.tfvars
+
+# Terraform 工作目录
+.terraform/
+.terraform.lock.hcl
+
+# Terraform 计划输出
+*.tfplan
+*.plan
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# 日志
+*.log
+crash.log
+crash.*.log
